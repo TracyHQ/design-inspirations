@@ -1,8 +1,31 @@
 {
   "schemaVersion": "tracy-community-inspirations/v1",
-  "count": 86,
-  "updatedAt": "2026-10-06T04:56:51.494Z",
+  "count": 87,
+  "updatedAt": "2026-11-29T03:03:35.988Z",
   "systems": [
+    {
+      "id": "brand:odysseas.pl",
+      "name": "Odysseas.pl",
+      "category": "Community",
+      "vi": false,
+      "nav": "top-left",
+      "hero": "centered",
+      "dark": true,
+      "host": "odysseas.pl",
+      "url": "https://www.odysseas.pl/",
+      "extractedAt": "2026-11-29T03:03:35.988Z",
+      "pages": false,
+      "counts": {
+        "colors": 17,
+        "fonts": 1,
+        "logos": 1,
+        "imagery": 8,
+        "fonts_files": 9,
+        "headings": 28,
+        "engineFiles": 19,
+        "slots": 151
+      }
+    },
     {
       "id": "brand:e-tech.tracy.site",
       "name": "E-tech",
