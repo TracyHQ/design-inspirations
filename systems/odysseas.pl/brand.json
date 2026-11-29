@@ -1,0 +1,163 @@
+{
+  "name": "Odysseas.pl",
+  "tagline": "Przypominamy o obowiązku opłacenia składek członkowskich za rok 2025",
+  "description": "0 Skip to Content Odysseas.pl O nas Wydarzenia Historia 200 lat Niepodległej Grecji 200lecie - Powstanie Narodowowyzwoleńcze 200lecie - Sulioci 200lecie - Kleftes - powstańcy i rozbójnicy 200lecie - Androutsos, Kolokotronis i Bubulina 200lecie - Oblężenie Missolungi 200lecie - Bitwa morska w zatoce Navarino 200lecie - Wojna rosyjsko-turecka 200lecie - Powstanie Państwa Greckiego Historia Greków Pontyjskich Historia Pontu - Wysiedlenie, ludobójstwo i pamięć Historia Pontu - Ośrodek kultury hellenistycznej Historia Pontu - Muzyka i taniec Kim byli Grecy z Dziwnowa Kontakt Open Menu Close Menu Odysseas.pl O nas Wydarzenia Historia 200 lat Niepodległej Grecji 200lecie - Powstanie Narodowowyzwoleńcze 200lecie - Sulioci 200lecie - Kleftes - powstańcy i rozbójnicy 200lecie - Androutsos, Kolokotronis i Bubulina 200lecie - Oblężenie Missolungi 200lecie - Bitwa morska w zatoce Navarino 200lecie - Wojna rosyjsko-turecka 200lecie - Powstanie Państwa Greckiego Historia Greków Pontyjskich Historia Pontu - Wysiedlenie, ludobójstwo i pamięć Historia Pontu - Ośrodek kultury hellenistycznej Historia Pontu - Muzyka i taniec Kim byli Grecy z Dziwnowa Kontakt Open Menu Close Menu O nas Wydarzenia Folder: Historia Back 200 lat Niepodległej Grecji 200lecie - Powstanie Narodowowyzwoleńcze 200lecie - Sulioci 200lecie - Kleftes - powstańcy i rozbójnicy 200lecie - Androutsos, Kolokotronis i Bubulina 200lecie - Oblężenie Missolungi 200lecie - Bitwa morska w zatoce Navarino 200lecie - Wojna rosyjsko-turecka 200lecie - Powstanie Państwa Greckiego Historia Greków Pontyjskich Historia Pontu - Wysiedlenie, ludobójstwo i pamięć Historia Pontu - Ośrodek kultury hellenistycznej Historia Pontu - Muzyka i taniec Kim byli Grecy z Dziwnowa Kontakt Stowarzyszenie Greków w Polsce Odysseas NR KONTA: 70 2340 0009 0740 2180 0000 0011",
+  "sourceUrl": "https://www.odysseas.pl/",
+  "logo": {
+    "primary": "logos/favicon-0.ico",
+    "alternates": [],
+    "notes": ""
+  },
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#000000",
+      "oklch": "",
+      "name": "Background",
+      "usage": "page canvas"
+    },
+    {
+      "role": "surface",
+      "hex": "#0a0a0a",
+      "oklch": "",
+      "name": "Surface",
+      "usage": "cards / raised surfaces"
+    },
+    {
+      "role": "foreground",
+      "hex": "#ffffff",
+      "oklch": "",
+      "name": "Foreground",
+      "usage": "body text"
+    },
+    {
+      "role": "muted",
+      "hex": "#737373",
+      "oklch": "",
+      "name": "Muted",
+      "usage": "secondary text"
+    },
+    {
+      "role": "border",
+      "hex": "#242424",
+      "oklch": "",
+      "name": "Border",
+      "usage": "hairlines / dividers"
+    },
+    {
+      "role": "accent",
+      "hex": "#00b4b3",
+      "oklch": "",
+      "name": "Accent",
+      "usage": "primary brand color"
+    },
+    {
+      "role": "accent-secondary",
+      "hex": "#007ee5",
+      "oklch": "",
+      "name": "Accent secondary",
+      "usage": "secondary brand color / links"
+    }
+  ],
+  "typography": {
+    "display": {
+      "family": "Poppins",
+      "fallbacks": [
+        "system-ui",
+        "-apple-system",
+        "Segoe UI",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ],
+      "weights": [
+        400,
+        700
+      ],
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    },
+    "body": {
+      "family": "Poppins",
+      "fallbacks": [
+        "system-ui",
+        "-apple-system",
+        "Segoe UI",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ],
+      "weights": [
+        400,
+        700
+      ],
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    }
+  },
+  "voice": {
+    "adjectives": [],
+    "tone": "",
+    "messagingPillars": [
+      "Przypominamy o obowiązku opłacenia składek członkowskich za rok 2025",
+      "•",
+      "Przypominamy o obowiązku opłacenia składek członkowskich za rok 2025 • Przypominamy o obowiązku opłacenia składek członkowskich za rok 2025 •"
+    ],
+    "vocabulary": {
+      "use": [],
+      "avoid": []
+    }
+  },
+  "imagery": {
+    "style": "",
+    "subjects": [],
+    "treatment": "",
+    "avoid": [],
+    "samples": [
+      {
+        "file": "imagery/hero-0.webp",
+        "kind": "hero",
+        "caption": "Hero image"
+      },
+      {
+        "file": "imagery/hero-1.webp",
+        "kind": "hero",
+        "caption": "Hero image 2"
+      },
+      {
+        "file": "imagery/hero-2.webp",
+        "kind": "hero",
+        "caption": "Hero image 3"
+      },
+      {
+        "file": "imagery/hero-3.webp",
+        "kind": "hero",
+        "caption": "Hero image 4"
+      },
+      {
+        "file": "imagery/hero-4.webp",
+        "kind": "hero",
+        "caption": "Hero image 5"
+      },
+      {
+        "file": "imagery/hero-5.webp",
+        "kind": "hero",
+        "caption": "Hero image 6"
+      },
+      {
+        "file": "imagery/hero-6.webp",
+        "kind": "hero",
+        "caption": "Hero image 7"
+      },
+      {
+        "file": "imagery/hero-7.webp",
+        "kind": "hero",
+        "caption": "Hero image 8"
+      }
+    ]
+  },
+  "layout": {
+    "radius": "8px",
+    "borderWeight": "1px",
+    "spacing": "8px baseline grid",
+    "postureRules": []
+  }
+}

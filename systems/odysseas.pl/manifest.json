@@ -1,0 +1,31 @@
+{
+  "id": "brand:odysseas.pl",
+  "host": "odysseas.pl",
+  "kind": "reference",
+  "slug": "odysseas-pl",
+  "name": "Odysseas.pl",
+  "category": "Reference",
+  "description": "0 Skip to Content Odysseas.pl O nas Wydarzenia Historia 200 lat Niepodległej Grecji 200lecie - Powstanie Narodowowyzwoleńcze 200lecie - Sulioci 200lecie - Kleftes - powstańcy i rozbójnicy 200lecie - Androutsos, Kolokotronis i Bubulina 200lecie - Oblężenie Missolungi 200lecie - Bitwa morska w zatoce Navarino 200lecie - Wojna rosyjsko-turecka 200lecie - Powstanie Państwa Greckiego Historia Greków Pontyjskich Historia Pontu - Wysiedlenie, ludobójstwo i pamięć Historia Pontu - Ośrodek kultury hellenistycznej Historia Pontu - Muzyka i taniec Kim byli Grecy z Dziwnowa Kontakt Open Menu Close Menu Odysseas.pl O nas Wydarzenia Historia 200 lat Niepodległej Grecji 200lecie - Powstanie Narodowowyzwoleńcze 200lecie - Sulioci 200lecie - Kleftes - powstańcy i rozbójnicy 200lecie - Androutsos, Kolokotronis i Bubulina 200lecie - Oblężenie Missolungi 200lecie - Bitwa morska w zatoce Navarino 200lecie - Wojna rosyjsko-turecka 200lecie - Powstanie Państwa Greckiego Historia Greków Pontyjskich Historia Pontu - Wysiedlenie, ludobójstwo i pamięć Historia Pontu - Ośrodek kultury hellenistycznej Historia Pontu - Muzyka i taniec Kim byli Grecy z Dziwnowa Kontakt Open Menu Close Menu O nas Wydarzenia Folder: Historia Back 200 lat Niepodległej Grecji 200lecie - Powstanie Narodowowyzwoleńcze 200lecie - Sulioci 200lecie - Kleftes - powstańcy i rozbójnicy 200lecie - Androutsos, Kolokotronis i Bubulina 200lecie - Oblężenie Missolungi 200lecie - Bitwa morska w zatoce Navarino 200lecie - Wojna rosyjsko-turecka 200lecie - Powstanie Państwa Greckiego Historia Greków Pontyjskich Historia Pontu - Wysiedlenie, ludobójstwo i pamięć Historia Pontu - Ośrodek kultury hellenistycznej Historia Pontu - Muzyka i taniec Kim byli Grecy z Dziwnowa Kontakt Stowarzyszenie Greków w Polsce Odysseas NR KONTA: 70 2340 0009 0740 2180 0000 0011",
+  "nav": "top-left",
+  "hero": "centered",
+  "source": {
+    "url": "https://www.odysseas.pl/",
+    "finalUrl": "https://www.odysseas.pl/",
+    "extractedAt": "2026-11-29T03:03:35.988Z",
+    "thin": false,
+    "blocked": false
+  },
+  "refined": [
+    "fonts: 1 faces self-hosted from Google Fonts (Poppins)"
+  ],
+  "counts": {
+    "colors": 17,
+    "fonts": 1,
+    "logos": 1,
+    "imagery": 8,
+    "fonts_files": 9,
+    "headings": 28,
+    "engineFiles": 19,
+    "slots": 151
+  }
+}
